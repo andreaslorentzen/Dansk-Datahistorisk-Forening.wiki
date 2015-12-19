@@ -1,14 +1,14 @@
 # Workflow
+
 An issue is created, it can be labeled with `feature` or `bug`.
 
-
+## Issue created
 The issue is now up for discussion, if the issue has to be resolved, a solution is discussed.
 These discussions can be done in the thread at the issue page, or orally in the team. 
 
 A small description of the solution **have to** be provided in the thread.
 
-
-At some point the project manager will assign one or more developers to the issue. The assigned developers will be responsible for develop the solution described the the thread, it also up to them to coordinate how and when.
+At some point the project manager will assign one or more developers to the issue. The assigned developers will be responsible to develop the solution described the the thread, it also up to them to coordinate how and when.
 
 
 When the solution is ready to be developed, the project manager will create a branch from the `develop` branch, an provide a reference to the new branch. The project manager adds the label `in progress`, so the assigned developers know they can start developing at that branch.
@@ -18,4 +18,7 @@ But it is **only** the project manager who create and merge branches from and to
 
 
 ## In progress
+When an issue is in progress the developers can always ask question in the thread doing the development. It is recommended to add the label `question`, and remove again when the question is resolved.
 
+
+If the developers is stocked and has stopped developing on the issue, they can add the lavel `blocked` to the issue. When the `blocked` label is on an issue the developers may not add commits to the issue. It is only the project manager which removes the `blocked` label again.
