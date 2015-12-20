@@ -32,6 +32,8 @@ All commit messages is prefixed with the issue number, as follow: `#1 test commi
 If the developers is stocked and has stopped developing on the issue, they can add the lavel `blocked` to the issue. When the `blocked` label is on an issue the developers may not add commits to the issue. It is only the project manager which removes the `blocked` label again, and after that the developers can continue developing.
 
 
-When the issue is done, the developers adds the label `done` and optional a pull request can be added or the project manager will just merge the issue branch into develop.
+When the issue is done, the developers adds the label `done`.
 
-After this, the `in progress` label is removed and the issue will be closed. 
+Optional a pull request can be created otherwise the project manager will just merge the issue branch into `develop`.
+
+After this, the project manager will remove the `in progress` and the issue will be closed. 
