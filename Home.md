@@ -18,7 +18,7 @@ At some point the project manager will assign one or more developers to the issu
 
 When the solution is ready to be developed, the project manager will create a branch from the `develop` branch, an provide a reference to the new branch. The project manager adds the label `in progress`, so the assigned developers know they can start developing at that branch.
 
-The assigned developers has always the opportunity to created as meny branches from the branch provided one for the issue.
+The assigned developer always has the opportunity to create as many branches as they want from the branch provide for the issue.
 But it is **only** the project manager who create and merge branches from and to the `master` and `develop` branches.
 
 
